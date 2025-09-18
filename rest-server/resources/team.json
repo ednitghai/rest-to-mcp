@@ -1,0 +1,297 @@
+{
+  "manager": "Gagandeep Ghai",
+  "team_members": [
+    {
+      "name": "Juan Arias Roldan",
+      "location": "Santa Clara",
+      "level": "62",
+      "job": "Software Engineering",
+      "profession": "DEV",
+      "expertise": [
+        "Single family refresh tokens",
+        "Brokered Passkeys",
+        "AI workstream"
+      ],
+      "projects": [
+        "SFRT",
+        "Defender flow improvement",
+        "MAM Support 3P browser",
+        "FOCI"
+      ]
+    },
+    {
+      "name": "Fidelia Nawar",
+      "location": "Austin",
+      "level": "60",
+      "job": "Software Engineering",
+      "profession": "DEV",
+      "expertise": [
+        "iOS",
+        "Broker Usecases"
+      ],
+      "projects": [
+        "Mac broker",
+        "Mac broker private preview",
+        "MacOS Broker App (Preview)",
+        "MacOS Broker App (GA/Operationalization)"
+      ]
+    },
+    {
+      "name": "Sergei Demchenko",
+      "location": "Vancouver",
+      "level": "64",
+      "job": "Software Engineering",
+      "profession": "DEV",
+      "expertise": [
+        "Browser core",
+        "MSAL B2C",
+        "DUNA"
+      ],
+      "projects": [
+        "JS/native bridge + Edge fixes",
+        "Heads up screen + Edge fixes + DUNA rollout for EO/CBA",
+        "Finish Heads up screen",
+        "CIAM"
+      ]
+    },
+    {
+      "name": "Hieu Nguyen",
+      "location": "Auburn",
+      "level": "63",
+      "job": "Software Engineering",
+      "profession": "DEV",
+      "expertise": [
+        "Broker SSO seeding",
+        "Throttling",
+        "PRT",
+        "Cryptography"
+      ],
+      "projects": [
+        "Ironclad regression + ESTS crypto refactoring",
+        "Package 5 gap fix for token binding",
+        "Token binding tasks (empty device reg time + Mac CA screens)",
+        "HPKE",
+        "Safari token binding support, restart after Edge work is shipped in H2",
+        "TB",
+        "HPKE / PQ (TBD)"
+      ]
+    },
+    {
+      "name": "Sirisha Dudiki",
+      "location": "Sammamish",
+      "level": "62",
+      "job": "Software Engineering",
+      "profession": "DEV",
+      "expertise": [
+        "MSA",
+        "MFA on 1P apps",
+        "Backup and restore"
+      ],
+      "recent_work": [
+        "Jadis",
+        "Group key deprecation",
+        "Backup and restore"
+      ]
+    },
+    {
+      "name": "Zhisheng Liu",
+      "location": "Vancouver",
+      "level": "62",
+      "job": "Software Engineering",
+      "profession": "DEV",
+      "expertise": [
+        "Passkeys",
+        "Auth Signals"
+      ],
+      "recent_work": [
+        "Passkey funnel improvements",
+        "Signals for ID protection"
+      ]
+    },
+    {
+      "name": "Gowri Alwarsamy",
+      "location": "Redmond",
+      "level": "62",
+      "job": "Software Engineering",
+      "profession": "DEV",
+      "expertise": [
+        "Auth Signals",
+        "Pipelines",
+        "Jailbreak"
+      ],
+      "recent_work": [
+        "Signals for ID protection",
+        "Jailbreak detection",
+        "OS version upgrade"
+      ]
+    },
+    {
+      "name": "Antonio Alwan",
+      "location": "Redmond",
+      "level": "64",
+      "job": "Software Engineering",
+      "profession": "DEV",
+      "expertise": [
+        "WPJ",
+        "Device Registration",
+        "Telemetry"
+      ],
+      "projects": [
+        "TLS 1.3 rollout + Secure enclave support prep",
+        "Replace OpenSSL + remove ADRS allow-list for token protection + handle account_deleted error",
+        "Attestation support for Intune-Entra linking?",
+        "Device bound registration",
+        "Attestation Design",
+        "Attestation for SSO Extension Flows"
+      ]
+    },
+    {
+      "name": "Kai Song",
+      "location": "Bellevue",
+      "level": "63",
+      "job": "Software Engineering",
+      "profession": "DEV",
+      "expertise": [
+        "OneAuth",
+        "SSO Extension",
+        "XPC"
+      ],
+      "projects": [
+        "XPC",
+        "Support integration with iOS simulator tool",
+        "Start integrating with Feng for OneAuth automation",
+        "XPC integration continues, active rollout with partners"
+      ]
+    },
+    {
+      "name": "Swasti Gupta",
+      "location": "Redmond",
+      "level": "63",
+      "job": "Software Engineering",
+      "profession": "DEV",
+      "expertise": [
+        "Telemetry",
+        "EUDB compliance",
+        "MSAL"
+      ],
+      "projects": [
+        "EUDB fixes + breaking MSAL change",
+        "EC E2E work",
+        "Presentation skills",
+        "Pipelines / Emerald City"
+      ]
+    },
+    {
+      "name": "Joseph Pabon Navarro",
+      "location": "Redmond",
+      "level": "59",
+      "job": "Software Engineering",
+      "profession": "DEV",
+      "expertise": [
+        "iOS",
+        "React Native",
+        "AI driven development"
+      ],
+      "recent_work": [
+        "New FRX experience",
+        "React native deprecation"
+      ]
+    },
+    {
+      "name": "Mihai Petriuc",
+      "location": "Redmond",
+      "level": "63",
+      "job": "Software Engineering",
+      "profession": "DEV",
+      "expertise": [
+        "NGC for Mac",
+        "PSSO"
+      ],
+      "projects": [
+        "SDM reset design and POC",
+        "VisionPRO testing",
+        "SDM reset implementation",
+        "iOS/MacOS min version update",
+        "Platform SSO ownership going forward, transfer from Veena",
+        "PSSO attestation",
+        "PSSO Post GA"
+      ]
+    },
+    {
+      "name": "Maximus Agubuzo",
+      "location": "Atlanta",
+      "level": "59",
+      "job": "Software Engineering",
+      "profession": "DEV",
+      "expertise": [
+        "iOS",
+        "Backup and Restore",
+        "Jadis "
+      ],
+      "recent_work": [
+        "MFA on 1P apps",
+        "Backup and Restore",
+        "DRI Copilot"
+      ]
+    },
+    {
+      "name": "Roman Khrestek",
+      "location": "Seattle",
+      "level": "64",
+      "job": "Software Engineering",
+      "profession": "DEV",
+      "expertise": [
+        "Overall Authentocator lead",
+        "Passkeys",
+        "PSI"
+      ],
+      "recent_work": [
+        "Passkey GA",
+        "Passkey scopes"
+      ]
+    },
+    {
+      "name": "Jason Zeng",
+      "location": "Redmond",
+      "level": "64",
+      "job": "Software Engineering",
+      "profession": "DEV",
+      "expertise": [
+        "Overall Broker lead",
+        "Cross Cloud",
+        "Broker"
+      ],
+      "projects": [
+        "Wrap up all things on his plate (Cross-cloud, SSO ext concurrency, PSSO telemetry)",
+        "Code matching work on iOS + Cross cloud rollout support",
+        "Team Convergence"
+      ]
+    },
+    {
+      "name": "Ameya Patil",
+      "location": "Redmond",
+      "level": "63",
+      "job": "Software Engineering",
+      "profession": "DEV",
+      "expertise": [
+        "eSTS codebase",
+        "Token protection",
+        "PRTv4"
+      ],
+      "projects": [
+        "KDFv1 + conf client + unmanaged iOS ESTS work",
+        "Unmanaged iOS - 1P",
+        "KDFv1 rollout support",
+        "SDL review",
+        "Unmanaged iOS - 3P",
+        "KDFv1 rollout support",
+        "Unmanaged scenario - Auth app extension",
+        "KDFv1 rollout support (current date is end of June, might go faster)",
+        "Unmanaged scenario - E2E testing",
+        "Flowtoken expiry fix",
+        "TB Unmanaged Devices 1P apps",
+        "TB Unmanaged Devices 3P apps"
+      ]
+    }
+  ]
+}
